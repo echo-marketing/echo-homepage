@@ -34,20 +34,13 @@ a{color:inherit;text-decoration:none}a:hover{color:inherit}
 @keyframes breathe{0%,100%{filter:brightness(1)}50%{filter:brightness(1.15)}}
 @keyframes flash{0%{opacity:0;transform:scale(.2)}40%{opacity:1;transform:scale(1.3)}100%{opacity:.3;transform:scale(1)}}
 @keyframes wave{0%{opacity:0;transform:scale(1)}15%{opacity:.75}100%{opacity:0;transform:scale(5.4)}}
-.lgA{-webkit-mask-image:radial-gradient(ellipse 32% 21% at 26% 58.6%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 32% 21% at 26% 58.6%,#000 55%,transparent 100%);animation:echoIn 1.1s cubic-bezier(.2,.7,.2,1) .2s both}
-.lgB{--r:0%;-webkit-mask-image:radial-gradient(circle farthest-corner at 38.3% 58.6%,#000 calc(var(--r) - 14%),transparent var(--r));mask-image:radial-gradient(circle farthest-corner at 38.3% 58.6%,#000 calc(var(--r) - 14%),transparent var(--r));animation:spread 3.2s cubic-bezier(.3,.1,.3,1) 1.5s forwards,breathe 4s ease-in-out 5.2s infinite}
+.lgA{-webkit-mask-image:radial-gradient(ellipse 22% 18% at 40.5% 57.4%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 22% 18% at 40.5% 57.4%,#000 60%,transparent 100%);animation:echoIn 1.1s cubic-bezier(.2,.7,.2,1) .2s both}
+.lgB{--r:0%;-webkit-mask-image:radial-gradient(circle farthest-corner at 53.1% 57.4%,#000 calc(var(--r) - 14%),transparent var(--r));mask-image:radial-gradient(circle farthest-corner at 53.1% 57.4%,#000 calc(var(--r) - 14%),transparent var(--r));animation:spread 3.2s cubic-bezier(.3,.1,.3,1) 1.5s forwards,breathe 4s ease-in-out 5.2s infinite}
 .lg-flash{transform-box:fill-box;transform-origin:center;opacity:0;animation:flash 1s ease-out 1.1s forwards}
 .lg-wave{transform-box:fill-box;opacity:0;animation:wave 3.6s cubic-bezier(.2,.6,.3,1) infinite}
 @media (prefers-reduced-motion: reduce){.ring,.core,.scroll-dot,.lgA,.lgB,.lg-flash,.lg-wave{animation:none}.lgB{--r:200%}.lg-wave,.lg-flash{display:none}}
 </style>
-<style>
-html{scroll-behavior:smooth}
-.side-link{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 16px;border-radius:4px;font-size:15px;background:transparent;color:#4a5060;font-weight:500;border-left:3px solid transparent}
-.side-link.active{background:#eef3ff;color:#2563ff;font-weight:700;border-left-color:#2563ff}
-.tab-btn{min-height:44px;padding:0 18px;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;font-family:'Noto Sans KR',sans-serif;font-size:15px;font-weight:500;color:#5a6072;cursor:pointer}
-.tab-btn.active{border-bottom-color:#0b0d14;font-weight:700;color:#0b0d14}
-[hidden]{display:none !important}
-</style>
+<style>html{scroll-behavior:smooth}</style>
 </head>
 <body>
 <div id="top" style="font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #0b0d14; word-break: keep-all">
@@ -84,17 +77,17 @@ html{scroll-behavior:smooth}
 
     <div style="position: relative; flex: 1 1 520px; min-width: 0; height: 600px">
       <div id="logoWrap" style="position: absolute; inset: 0">
-      <div role="img" aria-label="ECHO MARKETING 로고" style="position: absolute; left: 50%; top: 50%; width: 122%; max-width: 1000px; aspect-ratio: 1200 / 505; transform: translate(-50%,-50%); background: #03050c">
-        <div aria-hidden="true" class="core" style="position: absolute; left: 38.3%; top: 58.6%; width: 1000px; height: 1000px; transform: translate(-50%,-50%); border-radius: 50%; background: radial-gradient(circle, rgba(40,100,255,0.32) 0%, rgba(25,70,220,0.16) 22%, rgba(10,40,160,0.07) 42%, rgba(3,5,12,0) 66%); pointer-events: none"></div>
-        <div aria-hidden="true" class="ring" style="position: absolute; left: 38.3%; top: 58.6%; width: 980px; height: 980px; transform: translate(-50%,-50%); border-radius: 50%; border: 1px solid rgba(60,120,255,0.14); box-shadow: 0 0 70px rgba(40,100,255,0.12), inset 0 0 70px rgba(40,100,255,0.12); pointer-events: none"></div>
-        <div aria-hidden="true" class="ring" style="position: absolute; left: 38.3%; top: 58.6%; width: 1260px; height: 1260px; transform: translate(-50%,-50%); border-radius: 50%; border: 1px solid rgba(60,120,255,0.1); box-shadow: 0 0 80px rgba(40,100,255,0.1), inset 0 0 80px rgba(40,100,255,0.1); animation-delay: 1.2s; pointer-events: none"></div>
-        <div style="position: absolute; inset: 0; mix-blend-mode: screen; isolation: isolate"><img class="lgA" src="logo.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
-        <img class="lgB" src="logo.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></div>
+      <div role="img" aria-label="ECHO 로고" style="position: absolute; left: 50%; top: 50%; width: 122%; max-width: 1000px; aspect-ratio: 1200 / 505; transform: translate(-50%,-50%); background: #03050c">
+        <div aria-hidden="true" class="core" style="position: absolute; left: 53.1%; top: 57.4%; width: 1000px; height: 1000px; transform: translate(-50%,-50%); border-radius: 50%; background: radial-gradient(circle, rgba(40,100,255,0.32) 0%, rgba(25,70,220,0.16) 22%, rgba(10,40,160,0.07) 42%, rgba(3,5,12,0) 66%); pointer-events: none"></div>
+        <div aria-hidden="true" class="ring" style="position: absolute; left: 53.1%; top: 57.4%; width: 980px; height: 980px; transform: translate(-50%,-50%); border-radius: 50%; border: 1px solid rgba(60,120,255,0.14); box-shadow: 0 0 70px rgba(40,100,255,0.12), inset 0 0 70px rgba(40,100,255,0.12); pointer-events: none"></div>
+        <div aria-hidden="true" class="ring" style="position: absolute; left: 53.1%; top: 57.4%; width: 1260px; height: 1260px; transform: translate(-50%,-50%); border-radius: 50%; border: 1px solid rgba(60,120,255,0.1); box-shadow: 0 0 80px rgba(40,100,255,0.1), inset 0 0 80px rgba(40,100,255,0.1); animation-delay: 1.2s; pointer-events: none"></div>
+        <div style="position: absolute; inset: 0; mix-blend-mode: screen; isolation: isolate"><img class="lgA" src="echo_logo.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+        <img class="lgB" src="echo_logo.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></div>
         <svg aria-hidden="true" viewBox="0 0 1200 505" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible">
 <defs><filter id="lgNeon" x="-60%" y="-30%" width="220%" height="160%"><feGaussianBlur stdDeviation="6" result="b"></feGaussianBlur><feColorMatrix in="b" type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.35  0 0 0 0 1  0 0 0 1.4 0" result="c"></feColorMatrix><feMerge><feMergeNode in="c"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
 <radialGradient id="lgFlash"><stop offset="0" stop-color="#ffffff"></stop><stop offset=".35" stop-color="#9cc2ff" stop-opacity=".8"></stop><stop offset="1" stop-color="#2f6bff" stop-opacity="0"></stop></radialGradient></defs>
-<path class="lg-wave" d="M 505.0 223.9 A 85 85 0 0 1 505.0 368.1" stroke="#3b82ff" stroke-width="3" stroke-linecap="round" fill="none" filter="url(#lgNeon)" style="transform-origin: -45.0px 72.1px; animation-delay: 4.8s"></path><path class="lg-wave" d="M 505.0 223.9 A 85 85 0 0 1 505.0 368.1" stroke="#3b82ff" stroke-width="3" stroke-linecap="round" fill="none" filter="url(#lgNeon)" style="transform-origin: -45.0px 72.1px; animation-delay: 6.6s"></path>
-<circle class="lg-flash" cx="392" cy="242" r="34" fill="url(#lgFlash)"></circle>
+<path class="lg-wave" d="M 674.1 230.6 A 70 70 0 0 1 674.1 349.4" stroke="#3b82ff" stroke-width="3" stroke-linecap="round" fill="none" filter="url(#lgNeon)" style="transform-origin: -37.1px 59.4px; animation-delay: 4.8s"></path><path class="lg-wave" d="M 674.1 230.6 A 70 70 0 0 1 674.1 349.4" stroke="#3b82ff" stroke-width="3" stroke-linecap="round" fill="none" filter="url(#lgNeon)" style="transform-origin: -37.1px 59.4px; animation-delay: 6.6s"></path>
+<circle class="lg-flash" cx="568" cy="243" r="30" fill="url(#lgFlash)"></circle>
         </svg>
       </div>
       </div>
@@ -329,8 +322,6 @@ html{scroll-behavior:smooth}
 </footer>
 
 </div>
-<script>
-document.getElementById('replayBtn').addEventListener('click',function(){var w=document.getElementById('logoWrap');var c=w.cloneNode(true);w.parentNode.replaceChild(c,w)});
-</script>
+<script>document.getElementById("replayBtn").addEventListener("click",function(){var w=document.getElementById("logoWrap");var c=w.cloneNode(true);w.parentNode.replaceChild(c,w)});</script>
 </body>
 </html>
